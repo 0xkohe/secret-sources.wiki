@@ -13,7 +13,7 @@ max_connections = 500
 
 
 ***
-## /etc/my.cnf
+## /etc/mysql/my.cnf
 ```
 [mysqld]
 # 最大接続数を拡張
