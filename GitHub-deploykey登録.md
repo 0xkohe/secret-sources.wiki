@@ -10,3 +10,7 @@ Host github.com
   User git
 ```
 chmod 600 ~/.ssh/config
+
+
+--- 
+git remote add origin URL
